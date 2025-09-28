@@ -1,0 +1,6 @@
+
+#hellohello
+#llohe
+#check if string is Rotating of Another
+def is_rotation(s1,s2) :
+	
